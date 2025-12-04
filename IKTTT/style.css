@@ -1,0 +1,61 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    background-image: url(img/bg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+h1{
+    font-weight: bold;
+    font-size: 5rem;
+    text-align: center;
+}
+header{
+    background-color: darkred;
+    border-bottom: 10px solid black;
+    font-size: 4rem;
+    display: flex;
+    align-items: center;
+    font-weight: 550;
+}
+#logo{
+    height: auto;
+    display: block;
+    border-right: 10px solid black;
+}
+nav{
+    margin: auto;
+    gap: 10vw;
+    display: flex;
+}
+#menu a{
+    text-decoration: none;
+    color: white;
+    border: 5px solid black;
+    padding: 10px;
+    border-radius: 6px;
+}
+#text{
+    display: block;
+    margin-right: 20px;
+    text-indent: 20px;
+    text-align: justify;
+}
+#img img{
+    width: 700px;
+    border: 5px solid black;
+    border-radius: 6px;
+}
+#img{
+    display: flex;
+    align-items: flex-start;
+}
+#oldal{
+    margin-top: 100px;
+    margin-left: 150px;
+    margin-right: 150px;
+    border: 10px solid black;
+    padding: 25px;
+    background-color: darkred;
+    font-size: 1.7rem;
+}
